@@ -5,13 +5,14 @@ Author: Nicholas J. Calabro
 -->
 <h1>Nicholas J. Calabro</h1>
 <h3>Overview</h3>
-<p>
+<p>&nbsp; 
 	Hanover, Massachusetts  &nbsp; | &nbsp; nicholasjcalabro@gmail.com
-	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-	Highly motivated Software Engineer seeking full-time employment this May.
-	My internship experience included a Dockerized program continuously decoding and transferring data from Elasticsearch to Postgres, and an Angular web application used to parse invoice PDFs.
+</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	Highly motivated Software Engineer seeking full-time employment.
+	My internship experience included two Dockerized production projects: one continuously decodes and transfers data from Elasticsearch to Postgres, and an Angular web application to automate nvoice PDFs parsing.
 	I implemented CI pipelines and extensive tests for both projects.
-	Strong foundation in database theory and design through experience and coursework.
+	Strong foundation in database theory and design through experience and coursework including production PostgreSQL queries.
 	Expanded my development skills on the Linux platform through coursework.
 	Awarded Eagle Scout in 2017.
 </p>
@@ -37,7 +38,7 @@ Author: Nicholas J. Calabro
 <div class="meta">
 	Bachelor of Science in Computer Science
 	<br>
-	Graduating in May, 2026
+	Graduated Cum Laude in May 2026
 </div>
 
 
@@ -48,49 +49,100 @@ Author: Nicholas J. Calabro
 
 
 <h6>Computing for Health and Medicine</h6>
-<p>
-	ResNet | Swin | PyTorch | Preprocessing | Feature Engineering
-	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-	Solved an introductory machine learning problem classifying skin lesions on the HAM10000.
-	Achieved 77.9% average accuracy across categories despite the imbalanced dataset.
-	Designed a Swin model on the NIH Chest X-ray dataset to classify 14 lung diseases.
-	This model exceeded 83% AUC on a dataset with significant label noise.
-	Special topics course focusing on applied machine learning.
+	<p>&nbsp; 
+		ResNet | Swin | PyTorch | Preprocessing | Feature Engineering
+	</p>
 
-	<br><a href="https://www.cs.uml.edu/~wzhou/comp5300.html">Professor's Course Page</a>
-</p><br>
+	<ul>
+		<li>Special topics course on applied machine learning in healthcare and medicine.</li>
+		<li>Solved a computer vision problem classifying skin lesions on the HAM10000 dataset.</li>
+		<li>Achieved 97% average accuracy across categories.</li>
+		<li>Designed and implemented a Swin model on the NIH Chest X-ray dataset to classify 14 lung diseases.</li>
+	</ul>
+
+	<p>
+		Project: Deployed Fullstack Chest X-ray Classifier
+	</p>
+
+	<ul>
+		<li>Expanded a X-ray classifier by designing and deploying a fullstack web interface using Docker, Cloudfared, Angular, Nginx, and FastAPI.</li>
+		<li>Attention and saliency maps are generating to indicate region of thoracic abnormality.</li>
+		<li>32 thresholds are tested against a held out partition of the dataset to determane approximate PPV and NPV for each abormality.</li>
+		<li>Real time monitoring of metrics like total submissions and map generation time are available through Grafana and Prometheus</li>
+	</ul>
+
+	<p>
+		<a href="https://github.com/ncalabro18/Chest-X-ray-Classifier">Chest X-ray Classifier GitHub</a>
+		<br>
+		<a href="https://www.cs.uml.edu/~wzhou/comp5300.html">Professor's Course Page</a>
+	</p>
+	<br><br>
+
 
 <h6>Introduction to Linux Development</h6>
-<p>
-	C | Makefile | BusyBox | Git
-	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-	Developed a Linux Filesystem, Shell, Block Device, and Character Device while cross-compiling for RISC-V targets. Programmed in Linux kernel space and managed internal kernel resources. Used GDB to debug GNU C over a socket. Curriculum designed by Red Hat.
+	<p>&nbsp; 
+		C | Makefile | BusyBox | Git | RISC-V
+	</p>
 
-	<br><a href="https://www.uml.edu/catalog/courses/comp/3085">UMass Lowell's Course Page</a>
-</p><br>
+	<ul>
+		<li>Developed a Linux Filesystem, Shell, Block Device, and Character Device while cross-compiling for RISC-V targets.</li>
+		<li>Programmed in Linux kernel space and managed internal kernel resources.</li>
+		<li>Used GDB to debug GNU C over a socket.</li>
+		<li>Curriculum designed by Red Hat. Submission of assignments completed with specific commit requirements through Git patches.</li>
+	</ul>
+
+	<p>
+		Project: RISC-V Linux Filesystem
+	</p>
+	<ul>
+		<li>Expanded the rudimentary Linux Filsystem to a robust module with 34 tests.</li>
+		<li>The build is deterministic and reproducable with a single command, with Docker and Make as the only host side dependancies.</li>
+		<li>Features O(1) creation time by eliminating linear-time table searches, renames, hard links, and soft links.</li>
+	</ul>
+
+
+	<p>
+		<a href="https://github.com/ncalabro18/filesystem">Filesystem GitHub</a>
+		<br>
+		<a href="https://www.uml.edu/catalog/courses/comp/3085">UMass Lowell's Course Page</a>
+	</p>
+	<br><br>
 
 
 <h6>Database I</h6>
-<p>
-	Oracle SQL | ER Diagrams
-	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-	Designed a medical database with doctors, patients, visits, appointments, and bills.
-	Created SQL queries to interact with the database and calculate mock hospital metrics.
+	<p>&nbsp; 
+		Oracle SQL | ER Diagrams
+	</p>
+	
+	<ul>
+		<li>Learned about cost calculations, B+ Trees, and ER diagrams.</li>
+		<li>Designed a medical database with doctors, patients, visits, appointments, and bills.</li>
+		<li>Created SQL queries to interact with the database and calculate mock hospital metrics.</li>
+	</ul>
 
-	<br><a href="https://www.uml.edu/catalog/courses/COMP/5730">UMass Lowell's Course Page</a>
-</p><br>
+	<p>
+		<a href="https://github.com/ncalabro18/Medical-Database-Project">Medical Database GitHub</a>
+		<br>
+		<a href="https://www.uml.edu/catalog/courses/COMP/5730">UMass Lowell's Course Page</a>
+	</p>
+	<br><br>
 
 
 <h6>Database II</h6>
-<p>
-	MySQL | PHP | ER Diagrams
-	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-	Designed a university Android app for students and instructors with a discussion board, login, grading, TA/grader assignment, transcripts, and enrollment features.
+	<p>&nbsp; 
+		MySQL | PHP | ER Diagrams
+	</p>
+	<ul>
+		<li>Designed a university Android app for students and instructors with a discussion board, login, grading, TA/grader assignment, transcripts, and enrollment features.</li>
+	</ul>
 
-	<br><a href="https://www.uml.edu/catalog/courses/comp/3100/">UMass Lowell's Course Page</a>
+	<p>
+		<a href="https://github.com/ncalabro18/database2">University Android App GitHub</a>
+		<br>
+		<a href="https://www.uml.edu/catalog/courses/comp/3100/">UMass Lowell's Course Page</a>
+	</p>
 	
-</p><br>
-
+	<br>
 
 </details>
 
@@ -113,57 +165,59 @@ Author: Nicholas J. Calabro
 		<h5>Responsibilities</h5>
 	</summary>
 
-<ul>
-<li>Designed, implemented, deployed, and monitored two projects written in Go and TypeScript, each running in production Kubernetes containers deployed through Travis CI.</li>
-<li>Developed both projects using Git while working with and learning from a team.</li>
-<li>Planned and managed project progression using GitHub Issues to facilitate communication.</li>
-<li>Requested and analyzed code reviews from other engineers, resulting in new improvements.</li>
-<li>Implemented comprehensive Go test suites with broad code coverage, improving code quality.</li>
-</ul>
+	<ul>
+		<li>Designed, implemented, deployed, and monitored two projects written in Go and TypeScript, each running in production Kubernetes containers deployed through Travis CI.</li>
+		<li>Developed both projects using Git while working with and learning from a team.</li>
+		<li>Planned and managed project progression using GitHub Issues to facilitate communication.</li>
+		<li>Requested and analyzed code reviews from other engineers, resulting in new improvements.</li>
+		<li>Implemented comprehensive Go test suites with broad code coverage, improving code quality.</li>
+	</ul>
 </details>
 
 <details>
 	<summary>
 		<h5>Projects</h5>
 	</summary>
-<br><h5>DMARC Reporter</h5>
-<p>&nbsp; Go | Postgres | Docker | Kubernetes | Prometheus | Sysdig | Git</p>
-<ul>
-<li>Protected key revenue streams by implementing a DMARC reporter to ensure email deliverability.</li>
-<li>Queried an Elasticsearch engine for thousands of daily 
-<abbr data-tip="Domain-based Message Authentication Reporting and Conformance - determines if emails will be delivered based on DKIM and SPF results">
-	DMARC
-</abbr>
+	<br><h5>DMARC Reporter</h5>
+	<p>&nbsp; Go | Postgres | Docker | Kubernetes | Prometheus | Sysdig | Git</p>
+	<ul>
+	<li>Protected key revenue streams by implementing a DMARC reporter to ensure email deliverability.</li>
+	<li>Queried an Elasticsearch engine for thousands of daily 
+	<abbr data-tip="Domain-based Message Authentication Reporting and Conformance - determines if emails will be delivered based on DKIM and SPF results">
+		DMARC
+	</abbr>
+	report emails from providers.</li>
+	<li>Parsed the reports, encoded in zipped Base64 into raw XML, then inserted the XML report data into a Postgres database table, providing a PostgreSQL interface for company engineers.</li>
+	<li>Created a robust monitoring service with Prometheus and Sysdig to graph email failure rates, system status, and performance.</li>
+	<li>In the event of significant send failures, these interfaces will eliminate or flag 
+	<abbr data-tip="DomainKeys Identified Mail - DNS record storing a public key for data integrity">
+		DKIM
+	</abbr>
+	 or
+	<abbr data-tip="Sender Policy Framework - list of valid IP addresses that a domain may send emails from">
+		SPF
+	</abbr>
+	 as the point of failure, reducing response times and lost revenue.</li>
+	</ul>
+	<br>
 
-report emails from providers.</li>
-<li>Parsed the reports, encoded in zipped Base64 into raw XML, then inserted the XML report data into a Postgres database table, providing a PostgreSQL interface for company engineers.</li>
-<li>Created a robust monitoring service with Prometheus and Sysdig to graph email failure rates, system status, and performance.</li>
-<li>In the event of significant send failures, these interfaces will eliminate or flag 
-<abbr data-tip="DomainKeys Identified Mail - DNS record storing a public key for data integrity">
-	DKIM
-</abbr>
- or
-<abbr data-tip="Sender Policy Framework - list of valid IP addresses that a domain may send emails from">
-	SPF
-</abbr>
- as the point of failure, reducing response times and lost revenue.</li>
-</ul>
-<br><h5>Invoice Scraper</h5>
-<p>&nbsp; Go | TypeScript | Angular | Docker | Kubernetes | Git</p>
-<ul>
-<li>Parsed submitted payments from invoice PDFs for leased IP addresses, automating a previously manual sysadmin task.</li>
-<li>Developed an Angular web application to submit invoices and to display the parsed results.</li>
-<li>Engineered a YAML-based configuration system for the invoice scraper backend, which facilitated the parsing of invoices from at least five different providers with varying syntax.</li>
-<li>Prepared intuitive Markdown documentation about creating or changing configurations to minimize labor time if the invoice syntax changed or a new IP provider required parsing.</li>
-<li>Incorporated optional output to display how the parser executes to indicate configuration errors, reducing manual time to configure the parser.</li>
-</ul>
+	<h5>Invoice Scraper</h5>
+	<p>&nbsp; Go | TypeScript | Angular | Docker | Kubernetes | Git</p>
+	<ul>
+	<li>Parsed submitted payments from invoice PDFs for leased IP addresses, automating a previously manual sysadmin task.</li>
+	<li>Developed an Angular web application to submit invoices and to display the parsed results.</li>
+	<li>Engineered a YAML-based configuration system for the invoice scraper backend, which facilitated the parsing of invoices from at least five different providers with varying syntax.</li>
+	<li>Prepared intuitive Markdown documentation about creating or changing configurations to minimize labor time if the invoice syntax changed or a new IP provider required parsing.</li>
+	<li>Incorporated optional output to display how the parser executes to indicate configuration errors, reducing manual time to configure the parser.</li>
+	</ul>
 
 </details>
+
 
 <h3>Skills</h3>
 <h4>Languages</h4>
 <p>
-	Go, Java, C, C++, Python, SQL
+	Go, Java, C, C++, Python, TypeScript, SQL
 </p>
 <h4>Tools, Frameworks, Libraries</h4>
 <p>
